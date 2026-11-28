@@ -1,0 +1,37 @@
+{
+  "name": "shinecare-pos",
+  "productName": "Shine Care POS",
+  "version": "1.0.0",
+  "description": "Shine Care General Store - offline POS, inventory, khata, delivery and shift management",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --demo",
+    "dist": "electron-builder --win"
+  },
+  "author": "Shine Care General Store",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "jsbarcode": "3.11.6",
+    "qrcode-generator": "1.4.4",
+    "sql.js": "1.10.3"
+  },
+  "devDependencies": {
+    "electron": "31.7.7",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "com.shinecare.pos",
+    "productName": "Shine Care POS",
+    "files": ["main.js", "preload.js", "services.js", "src/**/*", "node_modules/**/*"],
+    "win": { "target": ["nsis", "portable"] },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Shine Care POS",
+      "runAfterFinish": true
+    }
+  }
+}
