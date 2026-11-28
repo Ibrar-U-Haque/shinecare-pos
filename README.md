@@ -107,3 +107,7 @@ On a fresh install, log in as `admin` with the factory password set in `services
 
 ---
 Built by **Ibrar Ul Haque**.
+
+## License
+
+© 2026 Ibrar Ul Haque. All rights reserved. The code is shared for portfolio review only; commercial use, resale or redistribution is not permitted without written permission. See [LICENSE](LICENSE).
